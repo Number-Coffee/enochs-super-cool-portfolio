@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <audio>
+        <source src="">
+    </audio>
+</head>
+<body>
+    <header><nav>
+        <ul>
+            <li> <a href="#toaster-section">About Me</a></li>
+            <li> <a href="#poptart-section">Poptarts</a></li>
+            <li> <a href="#projects-section" id="projectsLink">Projects</a></li>
+            <li> <a href="#books-section">Books</a></li>
+        </ul>
+    </nav></header>
+    <div class="container" id="toaster-section">
+        <h1> About Me <img src="bitoast.png" id="toastpng"></h1>
+        <p>
+            hey guys enoch here. <strong>i code stuff.</strong> (including this website :P)<br> 
+            <strong>i play soccer and read.</strong> those are sort of hobbies. also piano. uhh. if i could be a household appliance, <strong>i'd be a toaster </strong> <br>
+            i love <strong>strawberry frosted pop tarts.</strong> yk what? ill make the next section poptart themed. cuz like i love them so much.
+        </p>
+        <a href="mailto:enochdude01@gmail.com" class="retro-btn" id="contactbtn" >Contact Me</a>
+    </div>
+    <div class="container" id="poptart-section">
+        <div id="frosting">
+            <h1 style="color: rgb(255, 224, 245);"> Poptarts </h1>
+        <p>
+            poptarts are great. i love the strawberry frosted ones, especially if you refridgerate them. i could eat them <br>
+            all day. once i ate 2 boxes of pop tarts back to back. (i threw up afterwards) <nr>
+                <a target="_blank" href="https://docs.google.com/document/d/1ImO3_RPiIs20XHgKAdkGJpFp9JDvl4acQjKujMDiOYA/edit?usp=sharing" id="poptartessay">Heres a link to an essay i wrote about poptarts (for fun)</a>
+            </nr>        </p>
+        </div>
+    </div>
+    
+    <div class="container" id="projects-section">
+        <h1> SECRET SECTION </h1>
+        <h2 style="color: grey;">you need 4 toast to access this.</h2>
+        <p>
+            you will never know whats in here. (also, you gotta charge up the button by draging it)
+        </p>
+        
+        <input type="button" id="suspiciousBTN" onclick="openTab('projects')" value="TOUCH ME">
+    </div>
+    <div class="container" id="books-section">
+        <h1> All the books ive ever read ever</h1>
+        <p> <strong> wait, no, ive read WAY more than thi-</strong></p>
+        <ol style="margin-left: 25px;">
+            <li>The Odyssey (required for english)</li><br>
+            <li>The Alchemist (required for english)</li><br>
+            <li>The effect of Pop Tarts on the socio-political state of the world. (Best article ive ever read)</li><br>
+            <li>The Cat in the Hat (the one by dr. sus)</li><br>
+            <li>Percy Jackson and the Lightning Theif</li><br>
+            <li>Percy Jackson and the Sea of Monsters</li><br>
+            <li>Percy Jackson and the Eviction Notice</li><br>
+            <li>Percy Jackson and the Titan's Curse</li><br>
+            <li>Percy Jackson and the Battle of the Labyrnth</li><br>
+            <li>Percy Jackson and the Last Olympian</li><br>
+            <li>Percy Jackson - The Lost Hero</li><br>
+            <li>Percy Jackson - The Son of Neptune</li><br>
+            <li id="hiddentoaster">Percy Jackson - The Hidden Toaster</li><br>
+            <li>Percy Jackson - The Mark of Athena</li><br>
+            <li>Percy Jackson - The House of Hades</li><br>
+            <li>Percy Jackson - The Blood of Olympus</li><br>
+            
+            
+
+        </ol>
+    </div>
+    <div class="container">
+        <h1>thats kinda it. no more.</h1>
+        <h4>Enoch Olubiyi, 10/16/25</h4>
+    </div>
+    <div class="popup" id="projects-popup">
+    <div class="bar">
+        <button onclick="closeTab('projects')">X</button>
+    </div>
+        <div>
+            <h1><a target="_blank" href="https://number-coffee.github.io/low-quality-tic-tac-toe/">Tic Tac Toe</a></h1>
+            <img>
+        </div>
+        <div>
+            <h1><a target="_blank" href="https://number-coffee.github.io/Plant-Cell-Interactive-Diagram/">Plant Cell Diagram</a></h1>
+            <img>
+        </div>
+        <div>
+            <h1><a target="_blank" href="https://number-coffee.github.io/Terrible-To-Do-list/">Notes Website with Local Storage</a></h1>
+            <img>
+        </div>
+    </div>
+    <div class="container" id="toastcounter">
+        <div id="toastinside">
+            <h1> You have: <h1 id="toastcount">0</h1> peices of toast</h1>
+            <p>(if i were you id try to get some more toast)</p>
+        </div>
+        
+    </div>
+</body>
+<script src="portfolio.js"></script>
+</html>
